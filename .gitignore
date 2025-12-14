@@ -1,0 +1,8 @@
+*.pyc
+__pycache__/
+captures/*.cap
+captures/*.csv
+reports/*.txt
+wordlists/*.txt
+.DS_Store
+*.swp
